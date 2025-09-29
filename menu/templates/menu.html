@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Menu</h2>
+{% if items %}
+    <ul>
+        {% for item in items %}
+        <li>
+            <strong>{{item.name}}</strong> - $ {{item.price}}
+            <br>
+            <small>{{item.description}}</small>
+        </li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>No menu items available yet.</p>
+{% endif %}
+{% endblock %}
